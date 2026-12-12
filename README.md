@@ -16,7 +16,7 @@ Embedded Systems course project supporting **SDG 12 (Responsible Consumption and
 
 ## Video Demonstration
 
-[Watch the demonstration video](Smart%20Clothesline%20-%20Demonstration%20Video.mp4) (`Smart Clothesline - Demonstration Video.mp4`, about 48 MB). On GitHub, click the file and then **View raw** to play or download it.
+https://github.com/user-attachments/assets/0d195aec-6f64-4943-a95a-d61b5f3e3664
 
 ## Folder structure
 
