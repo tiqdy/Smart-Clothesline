@@ -1,0 +1,29 @@
+# ===== SECRETS: never push =====
+# WiFi password & Blynk token. Only secrets.example.h is pushed
+secrets.h
+**/secrets.h
+.env
+
+# ===== Build Arduino / PlatformIO =====
+build/
+*.bin
+*.elf
+*.hex
+*.map
+.pio/
+.vscode/
+.idea/
+
+# ===== Node =====
+node_modules/
+package-lock.json
+
+# ===== OS & Office temp files =====
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+
+# Compressed video copy, only for uploading via the GitHub web editor
+*(compressed for GitHub).mp4
